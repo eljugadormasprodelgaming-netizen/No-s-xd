@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">Onda</string>
+    <string name="app_tagline">Música local fluida · Sin anuncios · Gratis</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_playlists">Listas</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Buenos días</string>
+    <string name="greeting_afternoon">Buenas tardes</string>
+    <string name="greeting_evening">Buenas noches</string>
+
+    <!-- Home -->
+    <string name="home_resume_title">Continuar escuchando</string>
+    <string name="home_recently_played">Escuchadas recientemente</string>
+    <string name="home_most_played">Tus más reproducidas</string>
+    <string name="home_quick_favorites">Favoritas</string>
+    <string name="home_quick_recent">Recientes</string>
+    <string name="home_quick_shuffle">Aleatorio</string>
+    <string name="home_quick_top">Top</string>
+    <string name="home_quick_import">Importar</string>
+    <string name="home_hero_subtitle">Audio sin lag, 100% tuyo</string>
+
+    <!-- Library -->
+    <string name="library_search_hint">Buscar canciones, artistas o álbumes…</string>
+    <string name="library_tab_songs">Canciones</string>
+    <string name="library_tab_albums">Álbumes</string>
+    <string name="library_tab_artists">Artistas</string>
+    <string name="library_tab_folders">Carpetas</string>
+    <string name="library_sort_title">Título</string>
+    <string name="library_sort_artist">Artista</string>
+    <string name="library_sort_duration">Duración</string>
+    <string name="library_sort_recent">Añadidas</string>
+    <string name="library_play_all">Reproducir todo</string>
+    <string name="library_shuffle_all">Aleatorio</string>
+    <string name="library_rescan">Reescanear</string>
+    <string name="library_import_files">Importar audio</string>
+    <string name="library_unknown_artist">Artista desconocido</string>
+    <string name="library_unknown_album">Álbum desconocido</string>
+
+    <!-- Empty & Permission States -->
+    <string name="empty_library_title">Tu música vive aquí</string>
+    <string name="empty_library_subtitle">Concede acceso a tus archivos de audio locales o importa canciones directamente desde tu dispositivo. Sin cuentas ni anuncios.</string>
+    <string name="empty_permission_cta">Permitir acceso a música</string>
+    <string name="empty_import_cta">Importar archivos de audio</string>
+    <string name="empty_no_results_title">Sin resultados</string>
+    <string name="empty_no_results_subtitle">Prueba con otro término de búsqueda o rescannea tu dispositivo.</string>
+    <string name="empty_no_songs_found_title">No se encontraron canciones</string>
+    <string name="empty_no_songs_found_subtitle">Agrega archivos MP3, FLAC, M4A, WAV u OGG a tu dispositivo o impórtalos aquí mismo.</string>
+    <string name="empty_favorites_title">Aún no tienes favoritas</string>
+    <string name="empty_favorites_subtitle">Toca el corazón en cualquier canción para tenerla siempre a mano.</string>
+    <string name="empty_playlist_title">Lista vacía</string>
+    <string name="empty_playlist_subtitle">Añade canciones desde tu biblioteca para empezar.</string>
+    <string name="permission_denied_message">Puedes importar archivos de audio manualmente o activar el permiso en Ajustes del sistema.</string>
+
+    <!-- Playlists -->
+    <string name="playlists_smart_section">Colecciones inteligentes</string>
+    <string name="playlists_custom_section">Tus listas</string>
+    <string name="playlists_create_new">Nueva lista</string>
+    <string name="playlists_create_title">Crear lista de reproducción</string>
+    <string name="playlists_rename_title">Renombrar lista</string>
+    <string name="playlists_name_hint">Nombre de la lista</string>
+    <string name="playlists_create_action">Crear</string>
+    <string name="playlists_save_action">Guardar</string>
+    <string name="playlists_cancel_action">Cancelar</string>
+    <string name="playlists_delete_action">Eliminar</string>
+    <string name="playlists_add_to">Añadir a lista</string>
+    <string name="playlists_no_custom">Crea tu primera lista personalizada para organizar tus momentos.</string>
+
+    <!-- Player -->
+    <string name="player_now_playing">Reproduciendo</string>
+    <string name="player_queue">Cola de reproducción</string>
+    <string name="player_equalizer">Ecualizador</string>
+    <string name="player_sleep_timer">Temporizador</string>
+    <string name="player_speed">Velocidad</string>
+    <string name="player_play_next">Reproducir siguiente</string>
+    <string name="player_add_queue">Añadir a la cola</string>
+    <string name="player_track_details">Detalles de audio</string>
+    <string name="player_remove_favorite">Quitar de favoritas</string>
+    <string name="player_add_favorite">Añadir a favoritas</string>
+    <string name="player_shuffle">Aleatorio</string>
+    <string name="player_repeat">Repetir</string>
+    <string name="player_repeat_off">No repetir</string>
+    <string name="player_repeat_all">Repetir todo</string>
+    <string name="player_repeat_one">Repetir canción</string>
+    <string name="player_clear_queue">Limpiar cola</string>
+    <string name="player_empty_queue">La cola está vacía</string>
+
+    <!-- Equalizer & Sleep Timer -->
+    <string name="eq_title">Ecualizador</string>
+    <string name="eq_enable">Activar ecualizador</string>
+    <string name="eq_bass_boost">Refuerzo de graves</string>
+    <string name="eq_unavailable">Inicia la reproducción de una canción para activar el ecualizador del sistema en tiempo real.</string>
+    <string name="eq_reset">Restablecer</string>
+    <string name="timer_title">Temporizador de apagado</string>
+    <string name="timer_off">Desactivado</string>
+    <string name="timer_end_of_track">Al terminar la canción</string>
+    <string name="timer_active_prefix">Se detendrá en</string>
+
+    <!-- Settings -->
+    <string name="settings_audio_section">Audio y reproducción</string>
+    <string name="settings_appearance_section">Apariencia</string>
+    <string name="settings_library_section">Biblioteca local</string>
+    <string name="settings_about_section">Acerca de Onda</string>
+    <string name="settings_theme_label">Tema visual</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_dynamic_color">Color dinámico (Material You)</string>
+    <string name="settings_dynamic_color_desc">Adapta los acentos a tu fondo de pantalla</string>
+    <string name="settings_skip_short">Omitir clips cortos (&lt; 15 s)</string>
+    <string name="settings_skip_short_desc">Oculta tonos de llamada y audios de mensajería</string>
+    <string name="settings_rescan_desc">Busca nuevas canciones guardadas en tu dispositivo</string>
+    <string name="settings_import_desc">Selecciona archivos MP3, FLAC, M4A, WAV u OGG sin permisos amplios</string>
+    <string name="settings_free_badge">100% gratis · Sin anuncios · Sin rastreadores</string>
+    <string name="settings_version_label">Versión 1.0 · Reproducción local con Media3 ExoPlayer</string>
+
+    <!-- Playback Service -->
+    <string name="notification_channel_name">Reproducción de música</string>
+    <string name="notification_channel_desc">Controles de reproducción en segundo plano</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_next">Siguiente canción</string>
+    <string name="cd_previous">Canción anterior</string>
+    <string name="cd_album_art">Carátula del álbum</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_more">Más opciones</string>
+    <string name="cd_search">Buscar</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="cd_favorite">Favorita</string>
+    <string name="cd_remove">Eliminar</string>
+    <string name="cd_move_up">Subir</string>
+    <string name="cd_move_down">Bajar</string>
+    <string name="cd_sort">Ordenar</string>
+    <string name="cd_expand_player">Abrir reproductor</string>
+    <string name="cd_collapse_player">Minimizar reproductor</string>
+</resources>
